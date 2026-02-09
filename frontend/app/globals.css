@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0a0a0a] text-gray-100 antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+  
+  .card-dark {
+    @apply bg-[#1a1a1a] border border-white/10 rounded-2xl shadow-2xl;
+  }
+  
+  .input-dark {
+    @apply bg-[#1a1a1a] border border-white/10 rounded-xl text-gray-100 placeholder-gray-500 focus:border-blue-500/50 focus:ring-2 focus:ring-blue-500/20 transition-all;
+  }
+  
+  .button-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-medium transition-all shadow-lg hover:shadow-xl active:scale-[0.98];
+  }
+  
+  .button-secondary {
+    @apply bg-white/5 hover:bg-white/10 border border-white/10 text-gray-100 rounded-xl font-medium transition-all;
+  }
+}
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
